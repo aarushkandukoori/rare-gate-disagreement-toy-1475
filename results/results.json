@@ -1,0 +1,14 @@
+{
+  "eta": 0.05,
+  "lam": 0.05,
+  "horizon_steps": 1418,
+  "seeds_per_cell": 20,
+  "gf_cells_recovered": 7,
+  "gf_time_smallest_delta": 47.25,
+  "sgd_frac_budget_lt_0.01": 0.019,
+  "sgd_frac_budget_gt_1": 1.0,
+  "failed_zero_disagree_frac": 0.944,
+  "recovered_min_disagreements": 44,
+  "guide_mean_abs_gap": 0.057,
+  "runtime_s": 0.5
+}
